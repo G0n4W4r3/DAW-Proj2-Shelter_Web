@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pets-data SYSTEM "pets_data_base.dtd">
+
+<pets-data>
+
+    <pet>
+        <pet-data id="p001" sex="mascle" hair="curt">
+            <chip>985141000123456</chip>
+            <pet-name>Max</pet-name>
+            <birthday>2021-05-10</birthday>
+            <pedigree>true</pedigree>
+            <weight>12.5</weight>
+            <color>Marró i blanc</color>
+            <photo>max.jpg</photo>
+        </pet-data>
+        <owner>
+            <owner-name>Laura</owner-name>
+            <surname1>García</surname1>
+            <surname2>Martínez</surname2>
+            <address>Carrer Gran de Gràcia, 45, Barcelona</address>
+            <email>laura.garcia@email.com</email>
+            <phones>
+                <phone>611223344</phone>
+                <phone>933112233</phone>
+            </phones>
+        </owner>
+        <vaccinations>
+            <vaccination pet-ref="p001" lab="Pfizer Vet">
+                <vaccine-name>Ràbia</vaccine-name>
+                <admin-date>2023-01-15</admin-date>
+                <next-admin-date>2024-01-15</next-admin-date>
+            </vaccination>
+        </vaccinations>
+        <visits>
+            <visit id="v101" pet-ref="p001">
+                <date>2023-06-20</date>
+                <reason>Revisió anual</reason>
+                <diagnosis-treatment>Estat general bo. Vacunació de recordatori.</diagnosis-treatment>
+                <discharge-date>2023-06-20</discharge-date>
+            </visit>
+        </visits>
+    </pet>
+
+    <pet>
+        <pet-data id="p002" sex="femella" hair="llarg">
+            <chip>985141000654321</chip>
+            <pet-name>Luna</pet-name>
+            <birthday>2022-11-01</birthday>
+            <pedigree>false</pedigree>
+            <weight>4.1</weight>
+            <photo>luna.png</photo>
+        </pet-data>
+        <owner>
+            <owner-name>Marc</owner-name>
+            <surname1>Serrano</surname1>
+            <address>Avinguda Diagonal, 120, Barcelona</address>
+            <email>marc.serrano@email.com</email>
+            <phones>
+                <phone>611223344</phone>
+            </phones>
+        </owner>
+        <vaccinations>
+            <vaccination pet-ref="p002">
+                <vaccine-name>Trivalent felina</vaccine-name>
+                <admin-date>2023-02-10</admin-date>
+                <next-admin-date>2024-02-10</next-admin-date>
+            </vaccination>
+        </vaccinations>
+        <visits>
+            <visit id="v102" pet-ref="p002">
+                <date>2023-09-01</date>
+                <reason>Infecció d'oïda</reason>
+                <diagnosis-treatment>Otitis externa. Tractament amb gotes durant 7 dies.</diagnosis-treatment>
+            </visit>
+        </visits>
+    </pet>
+
+    <pet>
+        <pet-data id="p003" sex="mascle" hair="arrissat">
+            <chip>985141000999888</chip>
+            <pet-name>Kiko</pet-name>
+            <birthday>2019-03-15</birthday>
+            <pedigree>true</pedigree>
+            <weight>8.0</weight>
+            <color>Negre</color>
+            <photo>kiko.jpg</photo>
+        </pet-data>
+        <owner>
+            <owner-name>Núria</owner-name>
+            <surname1>Vidal</surname1>
+            <surname2>Soler</surname2>
+            <address>Carrer de la Marina, 88, Girona</address>
+            <email>nuria.vidal@email.com</email>
+            <phones>
+                <phone>622334455</phone>
+            </phones>
+        </owner>
+        <vaccinations>
+            <vaccination pet-ref="p003" lab="Zoetis">
+                <vaccine-name>Parvovirus</vaccine-name>
+                <admin-date>2022-04-05</admin-date>
+                <next-admin-date>2023-04-05</next-admin-date>
+            </vaccination>
+            <vaccination pet-ref="p003" lab="MSD Animal Health">
+                <vaccine-name>Ràbia</vaccine-name>
+                <admin-date>2023-04-05</admin-date>
+                <next-admin-date>2024-04-05</next-admin-date>
+            </vaccination>
+        </vaccinations>
+        <visits>
+            <visit id="v103" pet-ref="p003">
+                <date>2023-01-10</date>
+                <reason>Coixesa a la pata posterior</reason>
+                <diagnosis-treatment>Esquinç lleu. Repòs 3 dies i antiinflamatori.</diagnosis-treatment>
+                <discharge-date>2023-01-13</discharge-date>
+            </visit>
+            <visit id="v104" pet-ref="p003">
+                <date>2023-08-15</date>
+                <reason>Dermatitis</reason>
+                <diagnosis-treatment>Al·lèrgia a la pell. Canvi de pinso i xampú especial.</diagnosis-treatment>
+                <discharge-date>2023-08-22</discharge-date>
+            </visit>
+        </visits>
+    </pet>
+
+    <pet>
+        <pet-data id="p004" sex="femella" hair="curt">
+            <chip>985141000333222</chip>
+            <pet-name>Mimi</pet-name>
+            <birthday>2023-08-01</birthday>
+            <pedigree>false</pedigree>
+            <weight>0.8</weight>
+            <color>Gris</color>
+            <photo>mimi-cachorro.jpg</photo>
+        </pet-data>
+        <owner>
+            <owner-name>Joan</owner-name>
+            <surname1>Pons</surname1>
+            <address>Plaça Major, 3, Lleida</address>
+            <email>joan.pons@email.com</email>
+            <phones>
+                <phone>611223344</phone>
+            </phones>
+        </owner>
+        <vaccinations/>
+        <visits>
+            <visit id="v105" pet-ref="p004">
+                <date>2023-08-10</date>
+                <reason>Revisió inicial de cadell</reason>
+                <diagnosis-treatment>Estat de salut general bo.</diagnosis-treatment>
+                <discharge-date>2023-08-10</discharge-date>
+            </visit>
+        </visits>
+    </pet>
+
+</pets-data>

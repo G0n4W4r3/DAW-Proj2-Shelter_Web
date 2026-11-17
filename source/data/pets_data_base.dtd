@@ -1,0 +1,47 @@
+<!ELEMENT pets-data (pet+)>
+
+<!ELEMENT pet (pet-data, owner?, vaccinations, visits)>
+
+<!ELEMENT pet-data (chip, pet-name, birthday, pedigree, weight, color?, photo)>
+<!ATTLIST pet-data 
+    id ID #REQUIRED
+    sex (mascle | femella) #REQUIRED
+    hair (curt | llarg | arrissat) #REQUIRED>
+
+<!ELEMENT chip (#PCDATA)>
+<!ELEMENT pet-name (#PCDATA)>
+<!ELEMENT birthday (#PCDATA)>
+<!ELEMENT pedigree (#PCDATA)>
+<!ELEMENT weight (#PCDATA)>
+<!ELEMENT color (#PCDATA)>
+<!ELEMENT photo (#PCDATA)>
+
+<!ELEMENT owner (owner-name, surname1, surname2?, address, email, phones)>
+<!ELEMENT owner-name (#PCDATA)>
+<!ELEMENT surname1 (#PCDATA)>
+<!ELEMENT surname2 (#PCDATA)>
+<!ELEMENT address (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT phones (phone+)>
+<!ELEMENT phone (#PCDATA)>
+
+<!ELEMENT vaccinations (vaccination*)>
+<!ELEMENT vaccination (vaccine-name, admin-date, next-admin-date?)>
+<!ATTLIST vaccination 
+    pet-ref IDREF #REQUIRED
+    lab CDATA #IMPLIED>
+
+<!ELEMENT vaccine-name (#PCDATA)>
+<!ELEMENT admin-date (#PCDATA)>
+<!ELEMENT next-admin-date (#PCDATA)>
+
+<!ELEMENT visits (visit+)>
+<!ELEMENT visit (date, reason, diagnosis-treatment, discharge-date?)>
+<!ATTLIST visit 
+    id ID #REQUIRED
+    pet-ref IDREF #REQUIRED>
+
+<!ELEMENT date (#PCDATA)>
+<!ELEMENT reason (#PCDATA)>
+<!ELEMENT diagnosis-treatment (#PCDATA)>
+<!ELEMENT discharge-date (#PCDATA)>
