@@ -9,17 +9,17 @@
                 <meta charset="UTF-8"/>
                 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
                 <title>Fitxes de mascotes | Protectora</title>
-                <link rel="stylesheet" href="../css/estil.css"/>
+                <link rel="stylesheet" href="../style/style.css"/>
             </head>
             <body>
-                <header class="site-header">
-                    <div class="logo">Protectora</div>
+
+                <header>
                     <nav>
                         <ul>
                             <li><a href="../index.html">Inici</a></li>
-                            <li><a href="../adopta.html">Adopta</a></li>
-                            <li><a href="../histories.html">Històries d'èxit</a></li>
-                            <li><a href="fitxes.html">Fitxes de mascotes</a></li>
+                            <li><a href="../pages/adopting.html">Adopta</a></li>
+                            <li><a href="../pages/stories.html">Històries d'èxit</a></li>
+                            <li><a href="pets_data_content.xml">Fitxes de mascotes</a></li>
                         </ul>
                     </nav>
                 </header>
@@ -29,9 +29,6 @@
                     <xsl:apply-templates select="pets-data/pet"/>
                 </main>
 
-                <footer class="site-footer">
-                    <p>© 2024 Protectora</p>
-                </footer>
             </body>
         </html>
     </xsl:template>
@@ -41,7 +38,7 @@
             <div>
                 <img class="pet-photo">
                     <xsl:attribute name="src">
-                        <xsl:text>../imatges/</xsl:text>
+                        <xsl:text>../assets/</xsl:text>
                         <xsl:value-of select="pet-data/photo"/>
                     </xsl:attribute>
                     <xsl:attribute name="alt">
