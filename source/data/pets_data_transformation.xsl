@@ -12,23 +12,25 @@
                 <link rel="stylesheet" href="../style/style.css"/>
             </head>
             <body>
-
                 <header>
+                    <h1>PROTECTORA NOUS COLLS</h1>
+                    <h2>Una nova vida pels animals</h2>
                     <nav>
-                        <ul>
-                            <li><a href="../index.html">Inici</a></li>
-                            <li><a href="../pages/adopting.html">Adopta</a></li>
-                            <li><a href="../pages/stories.html">Històries d'èxit</a></li>
-                            <li><a href="pets_data_content.xml">Fitxes de mascotes</a></li>
-                        </ul>
+                        <span class="header_options"><a href="../index.html">Inici</a></span>
+                        <span class="header_options"><a href="../pages/adopting.html">Adopta</a></span>
+                        <span class="header_options"><a href="../pages/stories.html">Històries d'èxit</a></span>
+                        <span class="header_options"><a href="pets_data_content.xml">Fitxes de mascotes</a></span>
                     </nav>
                 </header>
 
                 <main>
-                    <h1>Fitxes de mascotes</h1>
+                    <h1>Mascotes al noestre centre</h1>
                     <xsl:apply-templates select="pets-data/pet"/>
                 </main>
 
+                <footer>
+                    <p>~G0n4, Pedro González Navarro, Nous Colls ©</p>
+                </footer>
             </body>
         </html>
     </xsl:template>

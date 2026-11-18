@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abel&display=swap');
+
+:root{
+  --special-dark-blue: #447f87;
+  --back-darker-brown: #b5915b;
+  --back-brighter-brown: #d9b072;
+  --simple-white: #ffffff;
+  --simple-dark-gray: #434343;
+}
+
+html {
+  height: 100%;
+}
+
+body{
+  position: relative;
+  padding-bottom: 60px;
+  box-sizing: border-box;
+  background-color: var(--back-brighter-brown);
+  margin: 0;
+}
+
+main{
+  padding: 20px;
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--simple-white);
+  padding: .1px;
+  text-align: center;
+  box-shadow: 2px 2px 5px var(--simple-dark-gray);
+}
+
+header{
+  background-color: var(--simple-white);
+  padding: 20px;
+  width: 100%; 
+  box-sizing: border-box;
+  box-shadow: 2px 2px 5px var(--simple-dark-gray);
+}
+
+h1 {
+  font-family: "Patrick Hand";
+  font-weight: 700;
+  font-style: normal;
+  font-size: 56px;
+  line-height: .1;
+  letter-spacing: -.02em;
+  color: var(--special-dark-blue);
+  -webkit-font-smoothing: antialiased;
+  text-shadow: 2px 2px 3px var(--simple-dark-gray);
+}
+
+h2 {
+  font-family: "Indie Flower";
+  font-weight: 700;
+  font-style: italic;
+  font-size: 32px;
+  line-height: .1;
+  letter-spacing: -.02em;
+  color: var(--simple-dark-gray);
+  -webkit-font-smoothing: antialiased;
+  text-shadow: 2px 2px 3px var(--simple-dark-gray);
+}
+
+p {
+  font-family: "Abel";
+  font-weight: 700;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--simple-dark-gray);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  font-family: "Abel";
+  font-weight: 700;
+  font-style: italic;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--special-dark-blue);
+  -webkit-font-smoothing: antialiased;
+}
+
+nav {
+  font-size: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.header_options {
+  background-color: var(--back-darker-brown);
+  border-radius: 5px;
+  padding: 20px;
+  margin-inline: 5px; 
+  display: inline-block; 
+  font-size: 16px; 
+  box-shadow: 2px 2px 5px var(--simple-dark-gray);
+}
