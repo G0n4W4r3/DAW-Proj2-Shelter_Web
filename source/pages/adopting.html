@@ -6,22 +6,131 @@
     <link rel="stylesheet" href="../style/style.css">
 </head>
 <body>
+    <input type="radio" name="language" id="lang-ca" class="lang-input" checked>
+    <input type="radio" name="language" id="lang-es" class="lang-input">
+    <input type="radio" name="language" id="lang-en" class="lang-input">
+    
     <header>
         <div class="header-text">
             <h1>PROTECTORA NOUS COLLS</h1>
-            <h2>Una nova vida pels animals</h2>
+            <h2>
+                <span class="lang-ca">Una nova vida pels animals</span>
+                <span class="lang-es">Una nueva vida para los animales</span>
+                <span class="lang-en">A new life for animals</span>
+            </h2>
             <nav>
-                <span class="header_options"><a href="../index.html">Inici</a></span>
-                <span class="header_options"><a href="adopting.html">Adopta</a></span>
-                <span class="header_options"><a href="stories.html">Històries d'èxit</a></span>
-                <span class="header_options"><a href="../data/pets_data_content.xml">Fitxes de mascotes</a></span>
+                <span class="header_options">
+                    <a href="../index.html">
+                        <span class="lang-ca">Inici</span>
+                        <span class="lang-es">Inicio</span>
+                        <span class="lang-en">Home</span>
+                    </a>
+                </span>
+                <span class="header_options">
+                    <a href="../pages/adopting.html">
+                        <span class="lang-ca">Adopta</span>
+                        <span class="lang-es">Adopta</span>
+                        <span class="lang-en">Adopt</span>
+                    </a>
+                </span>
+                <span class="header_options">
+                    <a href="../pages/stories.html">
+                        <span class="lang-ca">Històries d'èxit</span>
+                        <span class="lang-es">Historias de éxito</span>
+                        <span class="lang-en">Success stories</span>
+                    </a>
+                </span>
+                <span class="header_options">
+                    <a href="../data/pets_data_content.xml">
+                        <span class="lang-ca">Fitxes de mascotes</span>
+                        <span class="lang-es">Fichas de mascotas</span>
+                        <span class="lang-en">Pet profiles</span>
+                    </a>
+                </span>
             </nav>
         </div>
+        
+        <div class="lang-switch">
+            <label for="lang-ca" class="lang-btn">CAT</label>
+            <label for="lang-es" class="lang-btn">ESP</label>
+            <label for="lang-en" class="lang-btn">ENG</label>
+        </div>
+        
         <img src="../assets/logo-nous_colls.png" alt="Nous Colls" class="header-logo">
     </header>
 
     <main>
-        <h1>Adopta</h1>
+        <h1>
+            <span class="lang-ca">Com adoptar</span>
+            <span class="lang-es">Cómo adoptar</span>
+            <span class="lang-en">How to adopt</span>
+        </h1>
+        <div class="solo-card">
+            <h2>
+                <span class="lang-ca">Requisits</span>
+                <span class="lang-es">Requisitos</span>
+                <span class="lang-en">Requirements</span>
+            </h2>
+            <ul class="lang-ca">
+                <li>Ser major d'edat</li>
+                <li>Acudir proveït de transportí si es vol adoptar un gat, o de corretja i collaret si es vol adoptar un gos.</li>
+                <li>Identificar amb microxip l'animal que vulgui adoptar, llevat que l'animal estigués identificat prèviament.</li>
+                <li>Vacunar davant de la ràbia aquells gossos amb més de tres mesos d'edat i excepte en el cas que l'animal estigués vacunat prèviament.</li>
+                <li>Fer-se càrrec dels tractaments preventius o obligatoris que necessiti a partir d'aquest moment el seu animal.</li>
+            </ul>
+            <ul class="lang-es">
+                <li>Ser mayor de edad</li>
+                <li>Acudir provisto de transportín si se quiere adoptar un gato, o de correa y collar si se quiere adoptar un perro.</li>
+                <li>Identificar con microchip al animal que desee adoptar, salvo que el animal esté identificado previamente.</li>
+                <li>Vacunar frente a la rabia a aquellos perros con más de tres meses de edad y excepto en caso de que el animal esté vacunado previamente.</li>
+                <li>Hacerse cargo de los tratamientos preventivos u obligatorios que necesite a partir de ese momento su animal.</li>
+            </ul>
+            <ul class="lang-en">
+                <li>Be of legal age.</li>
+                <li>Bring a pet carrier if adopting a cat, or a leash and collar if adopting a dog.</li>
+                <li>Have the animal you wish to adopt microchipped, unless it is already microchipped.</li>
+                <li>Ensure dogs over three months old are vaccinated against rabies, unless the animal has already been vaccinated.</li>
+                <li>Take responsibility for any preventive or mandatory treatments your animal may require from that point on.</li>
+            </ul>
+        </div>
+        <div class="solo-card">
+            <h2>
+                <span class="lang-ca">Tramitació</span>
+                <span class="lang-es">Tramitación</span>
+                <span class="lang-en">Processing</span>
+            </h2>
+            <ul class="lang-ca">
+                <li>Telefònica: a través del número del centre [+34 900 300 300].</li>
+                <li>Presencial: a la secretaria del propi centre. Se us atendrà a l'entrada de l'edifici.</li>
+            </ul>
+            <ul class="lang-es">
+                <li>Telefónica: a través del número del centro [+34 900 300 300].</li>
+                <li>Presencial: en la secretaría del propìo centro. Se le atenderá en la entrada del edificio.</li>
+            </ul>
+            <ul class="lang-en">
+                <li>By phone: via the center’s number [+34 900 300 300].</li>
+                <li>In person: at the center’s administrative office. You will be assisted at the building entrance.</li>
+            </ul>
+        </div>
+        <div class="solo-card">
+            <h2>
+                <span class="lang-ca">Documentació</span>
+                <span class="lang-es">Documentación</span>
+                <span class="lang-en">Documentation</span>
+            </h2>
+            <ul class="lang-ca">
+                <li>DNI, passaport o equivalent.</li>
+                <li>Signar un document d'adopció acceptant la propietat de l'animal al centre.</li>
+            </ul>
+            <ul class="lang-es">
+                <li>DNI, pasaporte o equivalente.</li>
+                <li>Firma de un documento de adopción aceptando la propiedad del animal en el centro.</li>
+            </ul>
+            <ul class="lang-en">
+                <li>National ID, passport, or equivalent document.</li>
+                <li>Signing an adoption document at the center, accepting ownership of the animal.</li>
+            </ul>
+        </div>
     </main>
 
     <footer>
@@ -29,6 +138,3 @@
     </footer>
 </body>
 </html>
-
-<!--Adopta: Llistat d'animals disponibles per a adopció, amb foto, 
-descripció, edat i altres característiques.-->

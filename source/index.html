@@ -7,22 +7,121 @@
     <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
+    <input type="radio" name="language" id="lang-ca" class="lang-input" checked>
+    <input type="radio" name="language" id="lang-es" class="lang-input">
+    <input type="radio" name="language" id="lang-en" class="lang-input">
+
     <header>
         <div class="header-text">
             <h1>PROTECTORA NOUS COLLS</h1>
-            <h2>Una nova vida pels animals</h2>
+            <h2>
+                <span class="lang-ca">Una nova vida pels animals</span>
+                <span class="lang-es">Una nueva vida para los animales</span>
+                <span class="lang-en">A new life for animals</span>
+            </h2>
             <nav>
-                <span class="header_options"><a href="index.html">Inici</a></span>
-                <span class="header_options"><a href="pages/adopting.html">Adopta</a></span>
-                <span class="header_options"><a href="pages/stories.html">Històries d'èxit</a></span>
-                <span class="header_options"><a href="data/pets_data_content.xml">Fitxes de mascotes</a></span>
+                <span class="header_options">
+                    <a href="index.html">
+                        <span class="lang-ca">Inici</span>
+                        <span class="lang-es">Inicio</span>
+                        <span class="lang-en">Home</span>
+                    </a>
+                </span>
+                <span class="header_options">
+                    <a href="pages/adopting.html">
+                        <span class="lang-ca">Adopta</span>
+                        <span class="lang-es">Adopta</span>
+                        <span class="lang-en">Adopt</span>
+                    </a>
+                </span>
+                <span class="header_options">
+                    <a href="pages/stories.html">
+                        <span class="lang-ca">Històries d'èxit</span>
+                        <span class="lang-es">Historias de éxito</span>
+                        <span class="lang-en">Success stories</span>
+                    </a>
+                </span>
+                <span class="header_options">
+                    <a href="data/pets_data_content.xml">
+                        <span class="lang-ca">Fitxes de mascotes</span>
+                        <span class="lang-es">Fichas de mascotas</span>
+                        <span class="lang-en">Pet profiles</span>
+                    </a>
+                </span>
             </nav>
         </div>
+        
+        <div class="lang-switch">
+            <label for="lang-ca" class="lang-btn">CAT</label>
+            <label for="lang-es" class="lang-btn">ESP</label>
+            <label for="lang-en" class="lang-btn">ENG</label>
+        </div>
+        
         <img src="assets/logo-nous_colls.png" alt="Nous Colls" class="header-logo">
     </header>
 
     <main>
-        <h1>Protectora de Barcelona</h1>
+        <h1>
+            <span class="lang-ca">Qui Som</span>
+            <span class="lang-es">Quiénes Somos</span>
+            <span class="lang-en">About Us</span>
+        </h1>
+        <div class="solo-card">
+            <h2>
+                <span class="lang-ca">Una protectora de Barcelona</span>
+                <span class="lang-es">Una protectora de Barcelona</span>
+                <span class="lang-en">A shelter from Barcelona</span>
+            </h2>
+            <p>
+                <span class="lang-ca">Tenim molts anys d'experiencia en consultes, diagnositcs, tractaments, adopcions i altres questions.</span>
+                <span class="lang-es">Tenemos muchos años de experiencia en consultas, diagnósticos, tratamientos, adopciones y otras cuestiones.</span>
+                <span class="lang-en">We have many years of experience in consultations, diagnoses, treatments, adoptions and other matters.</span>
+            </p>
+        </div>
+        
+        <h1>
+            <span class="lang-ca">Com treballem</span>
+            <span class="lang-es">Cómo trabajamos</span>
+            <span class="lang-en">How we work</span>
+        </h1>
+        <div class="cards-container">
+            <div class="content-card">
+                <h2>
+                    <span class="lang-ca">Missió</span>
+                    <span class="lang-es">Misión</span>
+                    <span class="lang-en">Mission</span>
+                </h2>
+                <p>
+                    <span class="lang-ca">Tenir cura dels animals que no tenen llar.</span>
+                    <span class="lang-es">Cuidar de los animales que no tienen hogar.</span>
+                    <span class="lang-en">To take care of animals that have no home.</span>
+                </p>
+            </div>
+            <div class="content-card">
+                <h2>
+                    <span class="lang-ca">Visió</span>
+                    <span class="lang-es">Visión</span>
+                    <span class="lang-en">Vision</span>
+                </h2>
+                <p>
+                    <span class="lang-ca">Oferir un servei tant a les persones com als animals de forma exemplar i millorar els sistemes d'adopció i cures.</span>
+                    <span class="lang-es">Ofrecer un servicio tanto a las personas como a los animales de forma ejemplar y mejorar los sistemas de adopción y cuidados.</span>
+                    <span class="lang-en">To offer an exemplary service to both people and animals and to improve adoption and care systems.</span>
+                </p>
+            </div>
+            <div class="content-card">
+                <h2>
+                    <span class="lang-ca">Valors</span>
+                    <span class="lang-es">Valores</span>
+                    <span class="lang-en">Values</span>
+                </h2>
+                <p>
+                    <span class="lang-ca">Empatia, cura, transparència i professionalitat.</span>
+                    <span class="lang-es">Empatía, cuidado, transparencia y profesionalidad.</span>
+                    <span class="lang-en">Empathy, care, transparency and professionalism.</span>
+                </p>
+            </div>
+        </div>
     </main>
 
     <footer>
