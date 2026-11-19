@@ -13,18 +13,21 @@
             </head>
             <body>
                 <header>
-                    <h1>PROTECTORA NOUS COLLS</h1>
-                    <h2>Una nova vida pels animals</h2>
-                    <nav>
-                        <span class="header_options"><a href="../index.html">Inici</a></span>
-                        <span class="header_options"><a href="../pages/adopting.html">Adopta</a></span>
-                        <span class="header_options"><a href="../pages/stories.html">Històries d'èxit</a></span>
-                        <span class="header_options"><a href="pets_data_content.xml">Fitxes de mascotes</a></span>
-                    </nav>
+                    <div class="header-text">
+                        <h1>PROTECTORA NOUS COLLS</h1>
+                        <h2>Una nova vida pels animals</h2>
+                        <nav>
+                            <span class="header_options"><a href="../index.html">Inici</a></span>
+                            <span class="header_options"><a href="../pages/adopting.html">Adopta</a></span>
+                            <span class="header_options"><a href="../pages/stories.html">Històries d'èxit</a></span>
+                            <span class="header_options"><a href="pets_data_content.xml">Fitxes de mascotes</a></span>
+                        </nav>
+                    </div>
+                    <img src="../assets/logo-nous_colls.png" alt="Nous Colls" class="header-logo"></img>
                 </header>
 
                 <main>
-                    <h1>Mascotes al noestre centre</h1>
+                    <h1>Mascotes al nostre centre</h1>
                     <xsl:apply-templates select="pets-data/pet"/>
                 </main>
 

@@ -16,7 +16,8 @@ html {
 
 body{
   position: relative;
-  padding-bottom: 60px;
+  min-height: 100%;
+  padding-bottom: 80px;
   box-sizing: border-box;
   background-color: var(--back-brighter-brown);
   margin: 0;
@@ -32,17 +33,33 @@ footer {
   left: 0;
   width: 100%;
   background-color: var(--simple-white);
-  padding: .1px;
+  padding: 20px 10px;
   text-align: center;
   box-shadow: 2px 2px 5px var(--simple-dark-gray);
+  box-sizing: border-box;
 }
 
-header{
+header {
   background-color: var(--simple-white);
-  padding: 20px;
+  padding: 30px 3%;
   width: 100%; 
   box-sizing: border-box;
   box-shadow: 2px 2px 5px var(--simple-dark-gray);
+  display: table;
+}
+
+.header-text {
+  float: left;
+  width: 65%;
+  padding-top: 10px;
+}
+
+.header-logo {
+  float: right;
+  width: 30%;
+  max-width: 300px;
+  height: auto;
+  margin-top: 15px;
 }
 
 h1 {
@@ -50,11 +67,13 @@ h1 {
   font-weight: 700;
   font-style: normal;
   font-size: 56px;
-  line-height: .1;
+  line-height: 1.1;
   letter-spacing: -.02em;
   color: var(--special-dark-blue);
   -webkit-font-smoothing: antialiased;
   text-shadow: 2px 2px 3px var(--simple-dark-gray);
+  margin-top: 0;
+  margin-bottom: 10px;
 }
 
 h2 {
@@ -62,11 +81,13 @@ h2 {
   font-weight: 700;
   font-style: italic;
   font-size: 32px;
-  line-height: .1;
+  line-height: 1.1;
   letter-spacing: -.02em;
   color: var(--simple-dark-gray);
   -webkit-font-smoothing: antialiased;
   text-shadow: 2px 2px 3px var(--simple-dark-gray);
+  margin-top: 0;
+  margin-bottom: 25px;
 }
 
 p {
@@ -95,14 +116,149 @@ nav {
   font-size: 0;
   margin: 0;
   padding: 0;
+  padding-bottom: 10px;
 }
 
 .header_options {
   background-color: var(--back-darker-brown);
   border-radius: 5px;
-  padding: 20px;
-  margin-inline: 5px; 
+  padding: 15px 20px;
+  margin: 5px;
   display: inline-block; 
   font-size: 16px; 
   box-shadow: 2px 2px 5px var(--simple-dark-gray);
+}
+
+.pet-card {
+  background-color: var(--simple-white);
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  box-shadow: 2px 2px 8px var(--simple-dark-gray);
+  overflow: hidden; 
+}
+
+.pet-card > div:first-child {
+  float: left;
+  width: 40%;
+  margin-right: 3%;
+  text-align: center;
+}
+
+.pet-photo {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 3px solid var(--back-darker-brown);
+  box-sizing: border-box;
+}
+
+.pet-card > div:last-child {
+  float: left;
+  width: 57%;
+}
+
+.pet-card h2 {
+  font-family: "Patrick Hand";
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 10px;
+  text-shadow: none;
+  color: var(--special-dark-blue);
+}
+
+.section-title {
+  font-family: "Patrick Hand";
+  font-size: 24px;
+  color: var(--special-dark-blue);
+  margin-top: 15px;
+  margin-bottom: 5px;
+  border-bottom: 2px dashed var(--back-darker-brown);
+  padding-bottom: 3px;
+}
+
+.badge {
+  font-family: "Abel";
+  font-size: 14px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 8px;
+  vertical-align: middle;
+  text-shadow: none;
+}
+
+.badge-yes { 
+  background-color: #d4edda; 
+  color: #155724; 
+  border: 1px solid #c3e6cb; 
+}
+
+.badge-no { 
+  background-color: #f8d7da; 
+  color: #721c24; 
+  border: 1px solid #f5c6cb; 
+}
+
+.pet-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+  font-family: "Abel";
+  font-size: 16px;
+  color: var(--simple-dark-gray);
+}
+
+.pet-card th, 
+.pet-card td {
+  padding: 4px 8px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.pet-card th {
+  width: 25%;
+  font-weight: bold;
+  color: var(--special-dark-blue);
+}
+
+.pet-card ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.visit-block {
+  background-color: #fdfaf6;
+  border-left: 4px solid var(--back-darker-brown);
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 0 5px 5px 0;
+  font-family: "Abel";
+  font-size: 16px;
+  color: var(--simple-dark-gray);
+}
+
+.visit-block div {
+  margin-bottom: 3px;
+}
+
+.visit-block .label {
+  font-weight: bold;
+  color: var(--special-dark-blue);
+  margin-right: 5px;
+}
+
+.visit-block .visit-id {
+  font-size: 14px;
+  color: #888;
+  margin-left: 5px;
+}
+
+@media (max-width: 768px) {
+  .pet-card > div:first-child,
+  .pet-card > div:last-child {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+  }
 }

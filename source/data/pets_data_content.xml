@@ -12,7 +12,7 @@
             <pedigree>true</pedigree>
             <weight>12.5</weight>
             <color>Marró i blanc</color>
-            <photo>.../assets/dog-01_max.png</photo>
+            <photo>../assets/dog-01_max.png</photo>
         </pet-data>
         <owner>
             <owner-name>Laura</owner-name>
@@ -49,7 +49,7 @@
             <birthday>2022-11-01</birthday>
             <pedigree>false</pedigree>
             <weight>4.1</weight>
-            <photo>.../assets/dog-02_luna.png</photo>
+            <photo>../assets/dog-02_luna.png</photo>
         </pet-data>
         <owner>
             <owner-name>Marc</owner-name>
@@ -84,7 +84,7 @@
             <pedigree>true</pedigree>
             <weight>8.0</weight>
             <color>Negre</color>
-            <photo>.../assets/dog-03_kiko.png</photo>
+            <photo>../assets/dog-03_kiko.png</photo>
         </pet-data>
         <owner>
             <owner-name>Núria</owner-name>
@@ -132,7 +132,7 @@
             <pedigree>false</pedigree>
             <weight>0.8</weight>
             <color>Gris</color>
-            <photo>.../assets/dog-02_mimi.png</photo>
+            <photo>../assets/dog-04_mimi.png</photo>
         </pet-data>
         <owner>
             <owner-name>Joan</owner-name>
