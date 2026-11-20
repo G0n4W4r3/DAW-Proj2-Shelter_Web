@@ -2,19 +2,30 @@
 @import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Abel&display=swap');
 
-:root{
+:root {
   --special-dark-blue: #447f87;
   --back-darker-brown: #b5915b;
   --back-brighter-brown: #d9b072;
   --simple-white: #ffffff;
   --simple-dark-gray: #434343;
+
+  --badge-yes-bg: #D5EDE0;
+  --badge-yes-text: #448762;
+  --badge-yes-border: #5BB583;
+  --badge-no-bg: #EDD5E1;
+  --badge-no-text: #874466;
+  --badge-no-border: #DE6FA6;
+
+  --table-border: #eeeeee;
+  --visit-bg: #fdfaf6;
+  --visit-id-text: #888888;
 }
 
 html {
   height: 100%;
 }
 
-body{
+body {
   position: relative;
   min-height: 100%;
   padding-bottom: 80px;
@@ -23,7 +34,7 @@ body{
   margin: 0;
 }
 
-main{
+main {
   padding: 60px;
 }
 
@@ -42,7 +53,7 @@ footer {
 header {
   background-color: var(--simple-white);
   padding: 30px 3%;
-  width: 100%; 
+  width: 100%;
   box-sizing: border-box;
   box-shadow: 2px 2px 5px var(--simple-dark-gray);
   display: table;
@@ -103,7 +114,7 @@ p, ul {
 
 li {
   margin-bottom: 10px;
-  margin-left: 40px
+  margin-left: 40px;
 }
 
 a {
@@ -129,12 +140,12 @@ nav {
   border-radius: 5px;
   padding: 15px 20px;
   margin: 5px;
-  display: inline-block; 
-  font-size: 16px; 
+  display: inline-block;
+  font-size: 16px;
   box-shadow: 2px 2px 5px var(--simple-dark-gray);
 }
 
-.header_options:hover{
+.header_options:hover {
   background-color: var(--back-brighter-brown);
 }
 
@@ -174,7 +185,7 @@ nav {
   padding: 15px 20px;
   margin-bottom: 20px;
   box-shadow: 2px 2px 8px var(--simple-dark-gray);
-  overflow: hidden; 
+  overflow: hidden;
 }
 
 .pet-card > div:first-child {
@@ -227,19 +238,20 @@ nav {
   text-shadow: none;
 }
 
-.badge-yes { 
-  background-color: #d4edda; 
-  color: #155724; 
-  border: 1px solid #c3e6cb; 
+.badge-yes {
+  background-color: var(--badge-yes-bg);
+  color: var(--badge-yes-text);
+  border: 1px solid var(--badge-yes-border);
 }
 
-.badge-no { 
-  background-color: #f8d7da; 
-  color: #721c24; 
-  border: 1px solid #f5c6cb; 
+.badge-no {
+  background-color: var(--badge-no-bg);
+  color: var(--badge-no-text);
+  border: 1px solid var(--badge-no-border);
 }
 
-.pet-card table, .pet-card ul {
+.pet-card table,
+.pet-card ul {
   width: 100%;
   border-collapse: collapse;
   margin-bottom: 10px;
@@ -248,11 +260,11 @@ nav {
   color: var(--simple-dark-gray);
 }
 
-.pet-card th, 
+.pet-card th,
 .pet-card td {
   padding: 4px 8px;
   text-align: left;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid var(--table-border);
 }
 
 .pet-card th {
@@ -267,7 +279,7 @@ nav {
 }
 
 .visit-block {
-  background-color: #fdfaf6;
+  background-color: var(--visit-bg);
   border-left: 4px solid var(--back-darker-brown);
   padding: 8px 12px;
   margin-bottom: 8px;
@@ -289,17 +301,8 @@ nav {
 
 .visit-block .visit-id {
   font-size: 14px;
-  color: #888;
+  color: var(--visit-id-text);
   margin-left: 5px;
-}
-
-@media (max-width: 768px) {
-  .pet-card > div:first-child,
-  .pet-card > div:last-child {
-    float: none;
-    width: 100%;
-    margin-right: 0;
-  }
 }
 
 .lang-input {
@@ -333,7 +336,22 @@ nav {
   background-color: var(--back-darker-brown);
 }
 
-.lang-ca, .lang-es, .lang-en {
+.bottom-image-card {
+  margin: 0 60px 20px 60px;
+  text-align: center;
+}
+
+.bottom-image {
+  width: 100%;
+  height: auto;
+  border-radius: 40px 40px 0px 0px;
+  border: 3px solid var(--back-darker-brown);
+  box-sizing: border-box;
+}
+
+.lang-ca,
+.lang-es,
+.lang-en {
   display: none;
 }
 

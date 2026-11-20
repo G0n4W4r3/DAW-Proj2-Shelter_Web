@@ -11,30 +11,80 @@
                 <title>Fitxes de mascotes | Protectora</title>
                 <link rel="stylesheet" href="../style/style.css"/>
             </head>
-            <body>
-                <header>
-                    <div class="header-text">
-                        <h1>PROTECTORA NOUS COLLS</h1>
-                        <h2>Una nova vida pels animals</h2>
-                        <nav>
-                            <span class="header_options"><a href="../index.html">Inici</a></span>
-                            <span class="header_options"><a href="../pages/adopting.html">Adopta</a></span>
-                            <span class="header_options"><a href="../pages/stories.html">Històries d'èxit</a></span>
-                            <span class="header_options"><a href="pets_data_content.xml">Fitxes de mascotes</a></span>
-                        </nav>
-                    </div>
-                    <img src="../assets/logo-nous_colls.png" alt="Nous Colls" class="header-logo"></img>
-                </header>
+                <body>
+                    <input type="radio" name="language" id="lang-ca" class="lang-input" checked="checked"/>
+                    <input type="radio" name="language" id="lang-es" class="lang-input"/>
+                    <input type="radio" name="language" id="lang-en" class="lang-input"/>
 
-                <main>
-                    <h1>Mascotes al nostre centre</h1>
-                    <xsl:apply-templates select="pets-data/pet"/>
-                </main>
+                    <header>
+                        <div class="header-text">
+                            <h1>PROTECTORA NOUS COLLS</h1>
+                            <h2>
+                                <span class="lang-ca">Una nova vida pels animals</span>
+                                <span class="lang-es">Una nueva vida para los animales</span>
+                                <span class="lang-en">A new life for animals</span>
+                            </h2>
+                            <nav>
+                                <span class="header_options">
+                                    <a href="../index.html">
+                                        <span class="lang-ca">Inici</span>
+                                        <span class="lang-es">Inicio</span>
+                                        <span class="lang-en">Home</span>
+                                    </a>
+                                </span>
+                                <span class="header_options">
+                                    <a href="../pages/adopting.html">
+                                        <span class="lang-ca">Adopta</span>
+                                        <span class="lang-es">Adopta</span>
+                                        <span class="lang-en">Adopt</span>
+                                    </a>
+                                </span>
+                                <span class="header_options">
+                                    <a href="../pages/stories.html">
+                                        <span class="lang-ca">Històries d'èxit</span>
+                                        <span class="lang-es">Historias de éxito</span>
+                                        <span class="lang-en">Success stories</span>
+                                    </a>
+                                </span>
+                                <span class="header_options">
+                                    <a href="pets_data_content.xml">
+                                        <span class="lang-ca">Fitxes de mascotes</span>
+                                        <span class="lang-es">Fichas de mascotas</span>
+                                        <span class="lang-en">Pet profiles</span>
+                                    </a>
+                                </span>
+                            </nav>
+                        </div>
+                        
+                        <div class="lang-switch">
+                            <label for="lang-ca" class="lang-btn">CAT</label>
+                            <label for="lang-es" class="lang-btn">ESP</label>
+                            <label for="lang-en" class="lang-btn">ENG</label>
+                        </div>
 
-                <footer>
-                    <p>~G0n4, Pedro González Navarro, Nous Colls ©</p>
-                </footer>
-            </body>
+                        <img src="../assets/logo-nous_colls.png" alt="Nous Colls" class="header-logo"/>
+                    </header>
+
+                    <main>
+                        <h1>
+                            <span class="lang-ca">Mascotes al nostre centre</span>
+                            <span class="lang-es">Mascotas en nuestro centro</span>
+                            <span class="lang-en">Pets at our center</span>
+                        </h1>
+                        <xsl:apply-templates select="pets-data/pet"/>
+                        <div class="solo-card">
+                            <p>
+                                <span class="lang-ca">Aquesta pàgina encara està en construcció; pots sol·licitar el llistat actual de tots els animals que resideixen al centre perquè t'arribi per correu o visitar el centre per veure'ls allà mateix. Gràcies per la comprensió!</span>
+                                <span class="lang-es">Esta página todavía está en construcción; puedes solicitar el listado actual de todos los animales que residen en el centro para que te llegue por correo o visitar el centro para verlos allí mismo. ¡Gracias por la comprensión!</span>
+                                <span class="lang-en">This page is still under construction; you can request a current list of all the animals residing at the center to be sent to you by email, or you can visit the center to see them in person. Thank you for your understanding!</span>
+                            </p>
+                        </div>
+                    </main>
+
+                    <footer>
+                        <p>~G0n4, Pedro González Navarro, Nous Colls ©</p>
+                    </footer>
+                </body>
         </html>
     </xsl:template>
 
