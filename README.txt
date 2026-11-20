@@ -22,7 +22,7 @@ Una altra sèrie de coses:
 - Tots els assets són propis, fets a mà amb l'editor "photopea" durant el projecte anterior.
 - Totes les fotos d'animals son reals i estan tretes de Google Imatges.
 - Gran part dels afegits com la traducció o la part estètica han estat possibles gràcies a posts de stack overflow per poder implementar les coses extra que volia probar.
-- La IA només s'ha fet servir per formatar codi o resoldre errors ja que aquests són uns llenguatges que encara no domino.
+- La IA només s'ha fet servir per formatar codi o resoldre errors ja que aquests són uns llenguatges que encara no domino; mai per a la part creativa per decisions ètiques personals.
 
 Finalment, un petit postmortem:
 Fer que els elements com el header, el footer i el main tinguessin unes mides i relacions adequades sense fer servir flexbox o grid i que res es trenqués ha estat el més desesperant de tot. No és perfecte i si poses la finestra de la web a certes mides es fa malbé tot una mica, però funciona.
